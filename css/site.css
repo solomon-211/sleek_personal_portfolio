@@ -354,7 +354,7 @@ html, html body { background: var(--site-bg) !important; color: var(--site-text)
 /* Case study and article headings share the teal band */
 .cs-hero, .ar-header { background: var(--site-ink-deep) !important; border-bottom: 0 !important; }
 .ar-header { padding-bottom: clamp(2.5rem, 5vw, 3.5rem); overflow: visible; }
-.cs-hero h1, .ar-title { color: #fff !important; text-transform: uppercase; }
+.cs-hero h1, .ar-title { color: #fff !important; }
 .cs-hero-subtitle, .ar-subtitle { color: rgba(255, 255, 255, 0.82) !important; }
 .cs-kicker, .ar-kicker { color: var(--site-orange) !important; }
 .cs-kicker a, .cs-kicker span, .ar-kicker a, .ar-kicker span { color: rgba(255, 255, 255, 0.66) !important; }

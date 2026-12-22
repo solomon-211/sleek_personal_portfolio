@@ -223,3 +223,10 @@ a.work__media:hover, a.feature__media:hover {
 /* Recognition, Right now, moments */
 .recognition__list, .moment__cap { font-size: var(--fs-14); }
 .about-now { font-size: var(--fs-16); line-height: 1.6; }
+
+/* Page and article titles: one serif voice across the site, as on the homepage */
+.page-hero__title, .xp-hero h1, .cs-hero h1, .ar-title {
+  font-family: 'Playfair Display', Georgia, serif !important; font-weight: 800 !important;
+  text-transform: none !important; letter-spacing: 0 !important; text-wrap: balance;
+}
+.page-hero__title em, .xp-hero h1 em { font-style: normal; color: var(--site-orange); }

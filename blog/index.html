@@ -40,9 +40,11 @@
     <meta name="theme-color" content="#ffffff">
     <script src="js/analytics.js?v=20261103" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261222b">
+    <link rel="stylesheet" href="css/site.css?v=20261222c">
     <link rel="stylesheet" href="css/journal.css?v=20261110">
-    <link rel="stylesheet" href="css/type.css?v=20261222">
+    <link rel="stylesheet" href="css/type.css?v=20261222c">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/redesign.css?v=20261222c">
 </head>
 <body class="page-journal">
 
@@ -70,7 +72,7 @@
     <!-- ── BLOG HEADER ── -->
     <header class="page-hero">
         <div class="page-hero__inner">
-            <h1 class="page-hero__title">Blog</h1>
+            <h1 class="page-hero__title">Things I&rsquo;m <em>learning</em>.</h1>
             <p class="page-hero__lead">Articles from my time at African Leadership University: what I am learning about building software, working in design and outreach, and helping students find their way to university.</p>
         </div>
     </header>
@@ -81,7 +83,7 @@
         <!-- Featured: latest story -->
         <article class="feature" data-topics="community leadership">
             <a class="feature__media" href="articles/alu-nairobi-nexus-light-academy/" tabindex="-1" aria-hidden="true">
-                <img src="images/feature-solomon.jpg" alt="" width="1400" height="948" loading="eager">
+                <img src="images/1747700820321.jpg" alt="" width="1280" height="1706" loading="eager">
             </a>
             <div class="feature__body">
                 <p class="kicker"><span class="kicker__accent">Latest</span> Community &middot; Aug 2026 &middot; 6 min read</p>
@@ -100,10 +102,6 @@
                     <h2 class="index__title" id="indexTitle">All writing</h2>
                     <p class="index__count" id="indexCount" aria-live="polite"></p>
                 </div>
-                <label class="search" for="journalSearch">
-                    <i class="fas fa-magnifying-glass search__icon" aria-hidden="true"></i>
-                    <input class="search__input" id="journalSearch" type="search" placeholder="Search articles" autocomplete="off" spellcheck="false" aria-label="Search articles">
-                </label>
                 <div class="seg" role="tablist" aria-label="Filter articles by topic">
                     <span class="seg__indicator" aria-hidden="true"></span>
                     <button class="seg__btn" role="tab" aria-selected="true" data-filter="all">All</button>
@@ -115,6 +113,7 @@
             </div>
 
             <div class="year" data-period="2026">
+                <h3 class="year__label">2026</h3>
                 <ol class="entries">
                     <li class="entry" data-topics="student">
                         <a class="entry__link" href="articles/financial-planning-young-adults/">
@@ -140,6 +139,7 @@
             </div>
 
             <div class="year" data-period="2025">
+                <h3 class="year__label">2025</h3>
                 <ol class="entries">
                     <li class="entry" data-topics="design">
                         <a class="entry__link" href="case-study/">

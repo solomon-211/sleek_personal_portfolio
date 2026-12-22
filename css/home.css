@@ -528,7 +528,7 @@ body.home {
 .hero--video .hero__title { text-transform: none; }
 
 /* Full name in the hero intro */
-.hero--video .hero__lead strong { font-family: 'Cormorant Upright', Georgia, serif; font-size: 1.3em; font-weight: 600; line-height: 1; }
+.hero--video .hero__lead strong { font-weight: 700; }
 
 /* Recognition strip: continues the hero, words slide in and out on a loop */
 .recognition { overflow: hidden; padding: 1rem 0; background: var(--site-ink-deep); }
