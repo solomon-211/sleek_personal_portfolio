@@ -203,9 +203,9 @@ a.work__media:hover, a.feature__media:hover {
   margin-right: auto;
   font-family: var(--site-display); font-weight: 700; font-size: var(--fs-20);
   letter-spacing: -0.01em; white-space: nowrap;
-  color: #fff !important; text-decoration: none !important;
+  color: var(--site-ink) !important; text-decoration: none !important;
 }
-.site-name:hover { color: var(--site-orange) !important; }
+.site-name:hover { color: var(--site-orange-ink) !important; }
 .site-name:focus-visible { outline: 2px solid var(--site-orange); outline-offset: 3px; }
 @media (max-width: 860px) {
   .site-header__inner { justify-content: flex-start; gap: 0.75rem; }

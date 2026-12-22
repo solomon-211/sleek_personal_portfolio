@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Cormorant+Upright:wght@600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261108">
+    <link rel="stylesheet" href="css/site.css?v=20261222b">
     <link rel="stylesheet" href="css/home.css?v=20261109b">
 
     <!-- Optional overrides for a separately hosted API.
@@ -99,7 +99,7 @@
             }
         }
         </script>
-    <link rel="stylesheet" href="css/type.css?v=20261109">
+    <link rel="stylesheet" href="css/type.css?v=20261222">
 </head>
 <body class="home">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -215,16 +215,18 @@
                         <p class="wall__desc">A data story on child stunting in Rwanda, told as a poster, a short video and an interactive website. Co-created with Saad Byiringiro.</p>
                         <a class="action-link" href="https://solomon-211.github.io/Infographic-competition_dynamic/" target="_blank" rel="noopener noreferrer">View the live infographic</a>
                     </li>
-                    <li class="wall__piece wall__piece--poster wall__piece--tall">
+                    <li class="wall__piece wall__piece--poster wall__piece--side">
                         <a class="wall__frame" href="case-study/" tabindex="-1">
                             <img src="images/Independence-day.jpg" alt="Independence Day campaign poster" width="1200" height="1600" loading="lazy">
                         </a>
-                        <p class="wall__type">Campaign design &middot; Case study</p>
-                        <h3 class="wall__name">Independence Day Campaign</h3>
-                        <p class="wall__desc">A poster for Uganda&rsquo;s Independence Day, made for print and social media.</p>
-                        <a class="action-link" href="case-study/">Read the case study</a>
+                        <div>
+                            <p class="wall__type">Campaign design &middot; Case study</p>
+                            <h3 class="wall__name">Independence Day Campaign</h3>
+                            <p class="wall__desc">A poster for Uganda&rsquo;s Independence Day, made for print and social media.</p>
+                            <a class="action-link" href="case-study/">Read the case study</a>
+                        </div>
                     </li>
-                    <li class="wall__piece wall__piece--poster wall__piece--apparel">
+                    <li class="wall__piece wall__piece--poster wall__piece--side wall__piece--apparel">
                         <a class="wall__frame" href="portfolio/" tabindex="-1">
                             <img src="images/apparel-hoodie.png" alt="Black hoodie with South Sudan map and gold chain graphic" width="724" height="900" loading="lazy">
                         </a>
@@ -288,24 +290,36 @@
         <section class="section" id="moments" aria-labelledby="momentsTitle">
             <div class="wrap">
                 <header class="section__head">
-                    <h2 class="section__title" id="momentsTitle">In the room</h2>
+                    <div class="section__head-row">
+                        <h2 class="section__title" id="momentsTitle">In the room</h2>
+                        <a href="blog/" class="action-link">All articles</a>
+                    </div>
                 </header>
                 <ul class="moments">
                     <li class="moment">
-                        <span class="moment__frame"><img src="images/1747700819023.jpg" alt="Solomon at the ALU Nairobi Nexus" width="1280" height="1706" loading="lazy"></span>
-                        <p class="moment__cap">At the ALU Nairobi Nexus</p>
+                        <a class="moment__link" href="articles/alu-marketing-extern-nairobi/">
+                            <span class="moment__frame"><img src="images/1747700819023.jpg" alt="Solomon at the ALU Nairobi Nexus" width="1280" height="1706" loading="lazy"></span>
+                            <p class="moment__cap">At the ALU Nairobi Nexus</p>
+                            <span class="action-link">Read the article</span>
+                        </a>
                     </li>
                     <li class="moment">
-                        <span class="moment__frame"><img src="images/1747700820321.jpg" alt="Looking out over Nairobi from Light Academy" width="1280" height="1706" loading="lazy"></span>
-                        <p class="moment__cap">Looking out over Nairobi from Light Academy</p>
+                        <a class="moment__link" href="articles/alu-nairobi-nexus-light-academy/">
+                            <span class="moment__frame"><img src="images/1747700820321.jpg" alt="Looking out over Nairobi from Light Academy" width="1280" height="1706" loading="lazy"></span>
+                            <p class="moment__cap">Looking out over Nairobi from Light Academy</p>
+                            <span class="action-link">Read the article</span>
+                        </a>
                     </li>
                     <li class="moment">
                         <span class="moment__frame"><img src="images/moment-do-hard-things.jpg" alt="Solomon standing in front of a Do Hard Things wall" width="900" height="1200" loading="lazy"></span>
                         <p class="moment__cap">#DoHardThings</p>
                     </li>
-                    <li class="moment">
-                        <span class="moment__frame"><img src="images/1754355782438.jpg" alt="Solomon&rsquo;s 2025 Aspire Leaders Program certificate" width="1241" height="949" loading="lazy"></span>
-                        <p class="moment__cap">Completing the 2025 Aspire Leaders Program</p>
+                    <li class="moment moment--doc">
+                        <a class="moment__link" href="articles/aspire-leaders-program/">
+                            <span class="moment__frame"><img src="images/1754355782438.jpg" alt="Solomon&rsquo;s 2025 Aspire Leaders Program certificate" width="1241" height="949" loading="lazy"></span>
+                            <p class="moment__cap">Completing the 2025 Aspire Leaders Program</p>
+                            <span class="action-link">Read the article</span>
+                        </a>
                     </li>
                 </ul>
             </div>

@@ -105,20 +105,29 @@ body.home {
 .section__lead { max-width: 68ch; margin-top: 0.75rem; font-size: var(--fs-18); line-height: 1.75; color: var(--site-text-2); }
 .wall {
   --wall-w: min(1400px, calc(100vw - 3rem));
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 0.72fr);
-  gap: clamp(1.5rem, 2.5vw, 2rem); align-items: start;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.75rem, 3vw, 3rem); align-items: start;
   width: var(--wall-w); margin: 0 0 0 calc((100% - var(--wall-w)) / 2);
   padding: 0.75rem 0 0; list-style: none;
 }
-.wall__piece--tall { grid-column: 3; grid-row: 1 / span 2; margin-top: clamp(2rem, 5vw, 4rem); }
-.wall__piece--apparel {
-  grid-column: 1 / span 2; display: grid; grid-template-columns: minmax(0, 0.45fr) minmax(0, 1fr);
-  gap: clamp(1.25rem, 2.5vw, 2rem); align-items: center;
+/* Top row: frames sit on a shared baseline so the captions line up */
+.wall__piece--site, .wall__piece--wide {
+  display: grid; grid-row: span 5; grid-template-rows: subgrid;
 }
+.wall__piece--site .wall__frame, .wall__piece--wide .wall__frame { align-self: end; }
+/* Bottom row: portrait pieces with their text beside them */
+.wall__piece--side {
+  display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2rem); align-items: center;
+  margin-top: clamp(2.5rem, 4vw, 3.5rem);
+}
+.wall__piece--side .wall__frame { margin-bottom: 0; aspect-ratio: 3 / 4; }
+.wall__piece--side .wall__frame img { width: 100%; height: 100%; object-fit: cover; }
 .wall__piece--apparel .wall__frame {
-  margin-bottom: 0; padding: 7%;
+  padding: 7%;
   background: radial-gradient(circle at 50% 38%, #fbf8f4 0%, #ece4da 70%, #ddd2c4 100%);
 }
+.wall__piece--apparel .wall__frame img { object-fit: contain; }
 .wall__frame {
   position: relative; display: block; margin-bottom: 1.25rem;
   background: #fff; border: var(--site-stroke); border-radius: 6px;
@@ -151,8 +160,11 @@ body.home {
 .tag-live::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 @media (max-width: 860px) {
   .wall { grid-template-columns: minmax(0, 1fr); width: auto; margin-left: 0; }
-  .wall__piece--tall { grid-column: auto; grid-row: auto; max-width: 26rem; margin-top: 0; }
-  .wall__piece--apparel { grid-column: auto; }
+  .wall__piece--wide { margin-top: 2.5rem; }
+}
+@media (max-width: 520px) {
+  .wall__piece--side { grid-template-columns: minmax(0, 1fr); }
+  .wall__piece--side .wall__frame { max-width: 20rem; }
 }
 
 /* ── About ──────────────────────────────────────────── */
@@ -564,11 +576,23 @@ body.home {
   gap: clamp(1.25rem, 2.5vw, 2rem); align-items: start;
   margin: 0; padding: 0.75rem 0 0; list-style: none;
 }
-.moment:nth-child(even) { margin-top: clamp(1.25rem, 3vw, 2.5rem); }
 .moment__frame {
-  position: relative; display: block; background: #fff;
+  position: relative; display: block; aspect-ratio: 3 / 4; background: #fff;
   border: var(--site-stroke); border-radius: 6px; box-shadow: 6px 6px 0 rgba(35, 61, 77, 0.1);
 }
-.moment__frame img { display: block; width: 100%; height: auto; border-radius: 5px; }
+.moment__frame img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 5px; }
+/* Documents are shown whole, mounted on a soft backdrop */
+.moment--doc .moment__frame {
+  display: grid; place-items: center; padding: 8%;
+  background: radial-gradient(circle at 50% 40%, #fbf8f4 0%, #ece4da 75%, #ddd2c4 100%);
+}
+.moment--doc .moment__frame img {
+  height: auto; object-fit: contain; border-radius: 2px;
+  box-shadow: 0 6px 14px rgba(26, 45, 58, 0.18);
+}
 .moment__cap { margin-top: 0.85rem; font-weight: 600; line-height: 1.45; color: var(--site-ink); }
+.moment__link { display: block; color: inherit; text-decoration: none; }
+.moment__link .moment__frame { transition: border-color 0.2s ease; }
+.moment__link:hover .moment__frame, .moment__link:focus-visible .moment__frame { border-color: var(--site-orange); }
+.moment__link .action-link { display: inline-block; margin-top: 0.5rem; font-size: var(--fs-14); }
 @media (max-width: 860px) { .moments { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
